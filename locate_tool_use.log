@@ -1,0 +1,248 @@
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-12308
+Tool usage:
+  cd: 34
+  python: 19
+  view: 12
+  create: 7
+  grep: 6
+  str_replace: 4
+  find: 2
+  submit: 2
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-22865
+Tool usage:
+  cd: 27
+  python: 20
+  create: 9
+  grep: 8
+  view: 8
+  str_replace: 3
+  find: 2
+  head: 2
+  submit: 2
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-24627
+Tool usage:
+  cd: 31
+  python: 21
+  view: 15
+  grep: 9
+  create: 6
+  head: 4
+  str_replace: 3
+  submit: 2
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-16938
+Tool usage:
+  cd: 25
+  python: 22
+  view: 12
+  create: 8
+  str_replace: 4
+  grep: 3
+  submit: 2
+  find: 1
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-15973
+Tool usage:
+  cd: 43
+  view: 31
+  grep: 25
+  python: 17
+  str_replace: 14
+  create: 8
+  find: 5
+  submit: 2
+  head: 1
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@sphinx-doc__sphinx-9258
+Tool usage:
+  cd: 49
+  view: 24
+  grep: 22
+  python: 19
+  create: 18
+  str_replace: 7
+  rm: 6
+  mkdir: 4
+  find: 3
+  cp: 3
+  head: 2
+  submit: 2
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-23314
+Tool usage:
+  cd: 36
+  python: 22
+  view: 14
+  grep: 14
+  create: 8
+  head: 8
+  str_replace: 4
+  submit: 2
+  rm: 1
+  ls: 1
+  echo: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-13344
+Tool usage:
+  cd: 31
+  python: 30
+  view: 29
+  str_replace: 13
+  create: 12
+  submit: 2
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-25960
+Tool usage:
+  cd: 34
+  view: 19
+  python: 16
+  grep: 12
+  create: 8
+  ls: 5
+  submit: 2
+  find: 1
+  str_replace: 1
+  rm: 1
+  echo: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-11848
+Tool usage:
+  cd: 23
+  python: 21
+  view: 11
+  create: 8
+  str_replace: 3
+  submit: 2
+  find: 1
+  grep: 1
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@sympy__sympy-18763
+Tool usage:
+  cd: 24
+  python: 15
+  view: 12
+  create: 9
+  grep: 8
+  submit: 2
+  find: 1
+  str_replace: 1
+  head: 1
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@pytest-dev__pytest-6197
+Tool usage:
+  cd: 54
+  python: 33
+  view: 29
+  str_replace: 27
+  grep: 17
+  create: 7
+  head: 7
+  sed: 2
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-12193
+Tool usage:
+  cd: 37
+  python: 26
+  view: 12
+  create: 12
+  str_replace: 3
+  grep: 3
+  submit: 2
+  rm: 2
+  find: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@scikit-learn__scikit-learn-13124
+Tool usage:
+  cd: 29
+  python: 17
+  view: 14
+  str_replace: 7
+  grep: 4
+  create: 4
+  submit: 2
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-11734
+Tool usage:
+  view: 46
+  cd: 39
+  grep: 27
+  str_replace: 20
+  python: 14
+  create: 2
+  head: 2
+  find: 1
+  tail: 1
+  awk: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@astropy__astropy-8872
+Tool usage:
+  cd: 23
+  python: 17
+  create: 10
+  view: 8
+  grep: 4
+  str_replace: 2
+  submit: 2
+  find: 1
+  head: 1
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-13512
+Tool usage:
+  cd: 22
+  python: 19
+  view: 12
+  grep: 9
+  str_replace: 6
+  create: 5
+  head: 4
+  find: 3
+  xargs: 3
+  submit: 2
+  rm: 1
+--------------------------------------------------------------------------------
+Instance: 20250511_sweagent_lm_32b@sphinx-doc__sphinx-8459
+Tool usage:
+  cd: 6
+  create: 6
+  view: 5
+  str_replace: 3
+  grep: 2
+  python: 1
+  source: 1
+  pip: 1
+  mkdir: 1
+  python3: 1
+  submit: 1
+--------------------------------------------------------------------------------
+Instance: 20250511_sweagent_lm_32b@pytest-dev__pytest-5787
+Tool usage:
+  view: 11
+  cd: 11
+  python: 7
+  str_replace: 5
+  grep: 4
+  pip: 4
+  create: 2
+  submit: 1
+--------------------------------------------------------------------------------
+Instance: 20250511_sweagent_lm_32b@sympy__sympy-13878
+Tool usage:
+  cd: 34
+  python: 20
+  view: 15
+  grep: 14
+  str_replace: 12
+  create: 11
+--------------------------------------------------------------------------------

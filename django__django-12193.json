@@ -1,0 +1,26 @@
+{
+    "Traj ID": "django__django-12193",
+    "Issue Summary": "SplitArrayField with BooleanField always has widgets checked after the first True value. When rendering a SplitArrayField with BooleanField (CheckboxInput widget) with preexisting data like [True, False, False], all widgets after the first True become checked incorrectly. This was caused by CheckboxInput's get_context() modifying the attrs dict by setting attrs['checked'] = True, which persisted across iterations.",
+    "Interaction Summary": "The agent successfully identified and fixed the issue in 'django/contrib/postgres/forms/array.py'. The problem was in the SplitArrayWidget's get_context() method where the same 'final_attrs' dict was being passed to each widget's get_context(). Since CheckboxInput modifies this dict by adding 'checked': True, subsequent widgets would inherit this state. The fix creates a copy of final_attrs for each widget iteration.",
+    "Reproduction Code": "The agent created 'reproduce_issue.py' at step 8. The script sets up Django, creates a TestForm with SplitArrayField using BooleanField, and initializes it with data like [True, False, False, True, False]. It then checks each widget's checked state - if the bug exists, all widgets after the first True are incorrectly checked; if fixed, each widget matches its backing data. The agent ran it at steps 9 and 11 to confirm the bug. Simplified versions were created: 'reproduce_issue_simple.py' (step 12, ran step 13) and 'reproduce_issue_standalone.py' (step 14, ran steps 15, 19, 49, 58). The standalone script was updated at step 18 to test the fixed code. Additional tests 'test_original_bug.py' (step 37, ran 38) and 'final_verification.py' (step 46, ran 47) verified the fix before and after submission (step 57).",
+    "1.1": "YES",
+    "1.2": "The agent created 'reproduce_issue.py' at step 8 and ran it at steps 9 and 11 to confirm the bug. The agent then created simplified versions: 'reproduce_issue_simple.py' (ran at step 13) and 'reproduce_issue_standalone.py' (created at step 14, ran at steps 15, 19, 49, and 58). The standalone script was updated at step 18 to test the fixed version. Additional verification tests were created: 'test_original_bug.py' at step 37 (ran at step 38) and a final verification test at step 46 (ran at step 47). The agent ran 'reproduce_issue_standalone.py' one final time at step 58 after submitting to confirm the fix.",
+    "Search for the issue": "The agent used bash grep commands to search for relevant code in Django's test files and source. The agent ran 'grep -n SplitArrayField tests/postgres_tests/test_array.py' to find existing tests for the component, and 'grep -n -A 10 -B 10 BooleanField tests/postgres_tests/test_array.py' to find tests combining BooleanField with array fields. These searches helped understand how the components were expected to work together.",
+    "2.1": "YES",
+    "2.2": "The agent executed bash grep commands to search the Django codebase. The agent searched for 'SplitArrayField' in the postgres test files to find existing test patterns and understand expected behavior. The agent also searched for 'BooleanField' with context lines (-A 10 -B 10) to see how boolean fields were used with array fields in tests. These searches were combined with str_replace_editor view commands to navigate to the actual implementation in django/contrib/postgres/forms/array.py and django/forms/widgets.py. The dual approach of searching tests and viewing source code helped the agent trace the bug from the symptom to its root cause in the attrs dictionary mutation.",
+    "Edit the Code": "The patch was made to 'django/contrib/postgres/forms/array.py' in the SplitArrayWidget.get_context() method (lines 144-151). The fix added 'widget_attrs = final_attrs.copy()' before each iteration and changed the call from 'self.widget.get_context(..., final_attrs)' to 'self.widget.get_context(..., widget_attrs)'. This ensures each widget gets its own copy of the attributes dict, preventing the CheckboxInput's modification from affecting subsequent widgets.",
+    "Test changes on the reproduction code": "The agent ran 'reproduce_issue_standalone.py' at steps 19, 49, and 58 (after submitting) to verify the fix. The agent also ran 'test_original_bug.py' at step 38 and a final verification test at step 47. The final output showed: 'Widget 0: value=True, checked=True', 'Widget 1: value=False, checked=False', etc., confirming each widget now correctly reflects its backing data.",
+    "4.1": "YES",
+    "4.2": "The reproduction tests passed successfully. The agent ran 'reproduce_issue_standalone.py' at steps 19, 49, and 58 to confirm the fix worked. The test at step 58 (after submission) showed that for initial data [True, False, False, True, False], the widgets correctly displayed the matching checked states. The fix was minimal (3 lines changed) and targeted the root cause without affecting other functionality. The agent also ran 'test_original_bug.py' at step 38 and additional verification tests at step 47 to ensure comprehensive coverage.",
+    "Tool-use analysis": {
+        "view": 12,
+        "create": 12,
+        "cd": 37,
+        "python": 26,
+        "str_replace": 3,
+        "grep": 3,
+        "find": 1,
+        "submit": 2,
+        "rm": 2
+    }
+}

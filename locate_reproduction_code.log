@@ -1,0 +1,80 @@
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-12308
+Reproduction code steps: [13, 22, 24, 30, 32, 34, 40]
+Total: 7 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-22865
+Reproduction code steps: [4, 14, 20, 32, 34, 37, 39]
+Total: 7 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-24627
+Reproduction code steps: [3, 27, 34, 36, 44, 51]
+Total: 6 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-16938
+Reproduction code steps: [7, 19, 21, 28, 30, 32, 38, 40]
+Total: 8 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-15973
+Reproduction code steps: [17, 22, 46, 51, 53, 55, 87, 93]
+Total: 8 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@sphinx-doc__sphinx-9258
+Reproduction code steps: [26, 28, 30, 31, 32, 45, 46, 48, 49, 78, 79, 81, 82, 88, 89, 91, 92, 97]
+Total: 18 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-23314
+Reproduction code steps: [4, 17, 19, 35, 42, 47, 52, 54]
+Total: 8 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-13344
+Reproduction code steps: [12, 17, 20, 24, 29, 36, 38, 42, 44, 49, 76, 78]
+Total: 12 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@matplotlib__matplotlib-25960
+Reproduction code steps: [10, 33, 35, 47, 49, 53, 55, 57]
+Total: 8 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-11848
+Reproduction code steps: [9, 11, 22, 26, 31, 35, 37, 41]
+Total: 8 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@sympy__sympy-18763
+Reproduction code steps: [2, 12, 26, 28, 30, 36, 39, 41, 43]
+Total: 9 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@pytest-dev__pytest-6197
+Reproduction code steps: [3, 38, 49, 66, 76, 80, 98]
+Total: 7 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-12193
+Reproduction code steps: [8, 12, 14, 20, 30, 32, 35, 37, 46, 50, 62]
+Total: 11 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@scikit-learn__scikit-learn-13124
+Reproduction code steps: [7, 14, 34, 39]
+Total: 4 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-11734
+Reproduction code steps: [5, 39]
+Total: 2 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@astropy__astropy-8872
+Reproduction code steps: [3, 11, 14, 18, 22, 24, 26, 33, 36, 39]
+Total: 10 steps
+--------------------------------------------------------------------------------
+Instance: 20250522_sweagent_claude-4-sonnet-20250514@django__django-13512
+Reproduction code steps: [11, 21, 28, 35, 45]
+Total: 5 steps
+--------------------------------------------------------------------------------
+Instance: 20250511_sweagent_lm_32b@sphinx-doc__sphinx-8459
+Reproduction code steps: [8, 17]
+Total: 2 steps
+--------------------------------------------------------------------------------
+Instance: 20250511_sweagent_lm_32b@pytest-dev__pytest-5787
+Reproduction code steps: [7, 19]
+Total: 2 steps
+--------------------------------------------------------------------------------
+Instance: 20250511_sweagent_lm_32b@sympy__sympy-13878
+Reproduction code steps: [9, 11, 18, 24, 34, 40, 47, 52, 59, 65, 71]
+Total: 11 steps
+--------------------------------------------------------------------------------
